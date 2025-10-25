@@ -1,8 +1,3 @@
-My side
-ccc
-
-ddd
-
 [Link here](https://github.com/kiriniy/kiriniy.github.io/wiki)
 
 <p align="center">
@@ -14,3 +9,9 @@ ddd
     </picture>
   </a>
 </p>
+
+My side
+ccc
+
+ddd
+
